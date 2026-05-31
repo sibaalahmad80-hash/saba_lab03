@@ -1,0 +1,87 @@
+/* إعدادات الخطوط والصفحة العامة */
+body {
+  background-color: #f4f7f6;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 15px;
+}
+
+/* تنسيق خانات الإدخال والـ Inputs لجعلها فخمة وبدون خلفيات سوداء */
+input {
+  background-color: #ffffff !important;
+  color: #2c3e50 !important;
+  border: 1px solid #cbd5e1 !important;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+  margin-top: 5px;
+}
+
+input:focus {
+  border-color: #3498db !important;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.15);
+}
+
+/* تنسيق العناوين الكبيرة */
+h1 {
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+h2 {
+  color: #2980b9;
+  border-bottom: 2px solid #edf2f7;
+  padding-bottom: 8px;
+  margin-top: 0;
+}
+
+h3 {
+  color: #34495e;
+  margin-bottom: 10px;
+}
+
+/* تنسيق الأزرار لجعلها تفاعلية وفخمة */
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* تنسيق القوائم والعناصر داخل الجداول أو الكروت */
+ul {
+  padding-right: 20px;
+  margin: 10px 0;
+}
+
+li {
+  padding: 6px 0;
+  color: #555555;
+}
+
+/* لمسة جمالية للخطوط الفاصلة */
+hr {
+  border: 0;
+  height: 1px;
+  background: #cbd5e1;
+  margin: 30px 0;
+}
